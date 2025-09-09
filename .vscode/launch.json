@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "numbergame1",
+            "request": "launch",
+            "mainClass": "numbergame1",
+            "projectName": "Project_d6c0676a"
+        },
+        {
+            "type": "java",
+            "name": "StudentGrade",
+            "request": "launch",
+            "mainClass": "StudentGrade",
+            "projectName": "Project_d6c0676a"
+        },
+        {
+            "type": "java",
+            "name": "numbergame2",
+            "request": "launch",
+            "mainClass": "numbergame2",
+            "projectName": "Project_d6c0676a"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "numbergame",
+            "request": "launch",
+            "mainClass": "numbergame",
+            "projectName": "Project_d6c0676a"
+        }
+    ]
+}
